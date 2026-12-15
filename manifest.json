@@ -1,0 +1,222 @@
+{
+  "actualizado": "2026-12-15T20:33:10Z",
+  "esquema": 1,
+  "indice": {
+    "archivo": "indice.json",
+    "bytes": 7685,
+    "sha256": "d2f5995b56d0978f39bdd90d160894f1cc1322db1a413a5beba6f3d05a3f1f30"
+  },
+  "revision": 1,
+  "territorios": [
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T01.geojson",
+      "bytes": 135540,
+      "casas": 332,
+      "estado": "base",
+      "id": "T01",
+      "sha256": "e15947197e5966447a3d16c98a887bc8bc69dbb3086eccaeeaca6fd5f34c422d",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T02.geojson",
+      "bytes": 82801,
+      "casas": 204,
+      "estado": "base",
+      "id": "T02",
+      "sha256": "489f927f05e89901db12a0384ab1fcab59605624566db622e4c89588346b7029",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T03.geojson",
+      "bytes": 84944,
+      "casas": 235,
+      "estado": "base",
+      "id": "T03",
+      "sha256": "26ad5fa7f1a4a6934ce8df6e46de0d330f4d2695f87626c469455b7787add91e",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T04.geojson",
+      "bytes": 60812,
+      "casas": 152,
+      "estado": "base",
+      "id": "T04",
+      "sha256": "dc826d76075cb033dcba9dcaf4cd65b99a417038f84e97b0e84afc6d7c8f0192",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T05.geojson",
+      "bytes": 54516,
+      "casas": 130,
+      "estado": "base",
+      "id": "T05",
+      "sha256": "2af6197470d7ba9461b16b672fc98e875ae577ce2688ee4edcab78813ae9c4e8",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T06.geojson",
+      "bytes": 91468,
+      "casas": 218,
+      "estado": "base",
+      "id": "T06",
+      "sha256": "54b626c76543b0905c9213c8004e503d89bcde95de8912ba6bb9b2e6daffc63d",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T07.geojson",
+      "bytes": 78252,
+      "casas": 187,
+      "estado": "base",
+      "id": "T07",
+      "sha256": "113b23893e03d67b3b16da45f784d6e888dbf69170bba91bd1f80c968ff8be9b",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T08.geojson",
+      "bytes": 67425,
+      "casas": 160,
+      "estado": "base",
+      "id": "T08",
+      "sha256": "6d68530a13069ce305cb5990a9f96fff706af61d326c878e73d7aca80680254d",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T09.geojson",
+      "bytes": 76172,
+      "casas": 181,
+      "estado": "base",
+      "id": "T09",
+      "sha256": "379857481369ea5d15ddddaffdab3d7f9a4c9df6a12b6bd881496609dda670f5",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T10.geojson",
+      "bytes": 96287,
+      "casas": 229,
+      "estado": "base",
+      "id": "T10",
+      "sha256": "ba4a094d47c08022a4e2b3173d9adda410e7f39a815498051fd9c9cc45dcace6",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T11.geojson",
+      "bytes": 114168,
+      "casas": 270,
+      "estado": "base",
+      "id": "T11",
+      "sha256": "6bffdfeefd377b7baa70c287b14e1c5d0c0cd8d65310d87f52c762776b86a122",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T12.geojson",
+      "bytes": 54879,
+      "casas": 159,
+      "estado": "base",
+      "id": "T12",
+      "sha256": "2d5abfaf8519d4a4f6cfaf23cf016247c41fd9e2e6c15a7dd4e5343bd306e950",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T13.geojson",
+      "bytes": 63461,
+      "casas": 168,
+      "estado": "base",
+      "id": "T13",
+      "sha256": "03464c08f552719a05aeb24cd85c4d54dd6461f3baa08f4e307041faf69552ce",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T14.geojson",
+      "bytes": 105516,
+      "casas": 257,
+      "estado": "base",
+      "id": "T14",
+      "sha256": "1b91d8410612168d96abcb3d5e64d896cb4b6dda6ad1a012408d6ecf050b0380",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T15.geojson",
+      "bytes": 91898,
+      "casas": 217,
+      "estado": "base",
+      "id": "T15",
+      "sha256": "9ac01d9f8c01a1a6898737748a0faee2a76eba3d1135250b444f5d3b3627ba19",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T16.geojson",
+      "bytes": 110465,
+      "casas": 260,
+      "estado": "base",
+      "id": "T16",
+      "sha256": "c48ad015bd994cc2975fe00ab95380062b8ec5d291f3c0df6793dba77b7aa397",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T17.geojson",
+      "bytes": 107339,
+      "casas": 254,
+      "estado": "base",
+      "id": "T17",
+      "sha256": "a671071a4494558b22c8cb302341700404abfadcdabb0519050b54c185459b6a",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T18.geojson",
+      "bytes": 115196,
+      "casas": 280,
+      "estado": "listo",
+      "id": "T18",
+      "sha256": "d9cb803254d815c84fdd18f8c24b9fc817cbb5cb7c915a361028eee1a20eb0f0",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T19.geojson",
+      "bytes": 129480,
+      "casas": 308,
+      "estado": "base",
+      "id": "T19",
+      "sha256": "ad0cd8e07241e210b31b704ef05658072488878c489c412b913390967e5b2559",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T20.geojson",
+      "bytes": 99113,
+      "casas": 249,
+      "estado": "base",
+      "id": "T20",
+      "sha256": "9156a476a9d2528bcf2bb679456e690d9b8376ad427b06e4289def39fa6f5031",
+      "version": 1
+    },
+    {
+      "actualizado": "2026-12-15",
+      "archivo": "T21.geojson",
+      "bytes": 78638,
+      "casas": 230,
+      "estado": "base",
+      "id": "T21",
+      "sha256": "84c4ace34e4ff22ae9f517c1080d47b0be68df079f911e481cd294b35699113d",
+      "version": 1
+    }
+  ]
+}
