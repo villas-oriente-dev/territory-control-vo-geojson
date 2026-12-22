@@ -464,7 +464,7 @@
   {
     "id": "T20",
     "nombre": "Territorio 20",
-    "total_casas": 249,
+    "total_casas": 361,
     "bbox": [
       -89.5310901,
       20.9594461,
@@ -478,10 +478,12 @@
     "calles": [
       "C. 18-F",
       "C. 18-G",
+      "C. 67",
+      "C. 67-A",
       "C. 67-B",
       "C. 67-B1",
       "C. 67-C",
-      "Rasgo Monte"
+      "C. 67-C1"
     ]
   },
   {
