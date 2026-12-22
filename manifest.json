@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-22T17:44:02Z",
+  "actualizado": "2026-12-22T17:54:34Z",
   "esquema": 1,
   "indice": {
     "archivo": "indice.json",
     "bytes": 7714,
     "sha256": "6f506db26c3931767dd43f5685cbe4a7b2008c1616d74ac854f4d9f3e1307b9f"
   },
-  "revision": 3,
+  "revision": 4,
   "territorios": [
     {
       "actualizado": "2026-12-22",
@@ -165,8 +165,8 @@
       "casas": 260,
       "estado": "base",
       "id": "T16",
-      "sha256": "52ca39287fd8a519b54776bdb01e00312b02a7e5d302f878bdd6b04e472395ed",
-      "version": 3
+      "sha256": "4126b4cc3c94c0ae98bead93f576a060d30c5a4c650649a7b7c7627753df42bd",
+      "version": 4
     },
     {
       "actualizado": "2026-12-22",
