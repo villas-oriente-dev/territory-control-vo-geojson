@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-24T21:49:40Z",
+  "actualizado": "2026-12-24T21:54:43Z",
   "esquema": 1,
   "indice": {
     "archivo": "indice.json",
     "bytes": 7649,
     "sha256": "30f08e1e7d48d05b02a75d8d3bf37236fb5244167e4fd18851c9914c1fcc0700"
   },
-  "revision": 7,
+  "revision": 8,
   "territorios": [
     {
       "actualizado": "2026-12-22",
@@ -53,7 +53,7 @@
       "archivo": "T05.geojson",
       "bytes": 49713,
       "casas": 120,
-      "estado": "base",
+      "estado": "listo",
       "id": "T05",
       "sha256": "66bc41f9bd2f6e2f9e2528c2e0956c130e3fe164e1148c6594e4c30c9c0fe894",
       "version": 4
@@ -83,7 +83,7 @@
       "archivo": "T08.geojson",
       "bytes": 65132,
       "casas": 158,
-      "estado": "base",
+      "estado": "listo",
       "id": "T08",
       "sha256": "50f17ebf55aab1075e8310221b5554dc0442647de1f9928c1404363c9e08d49f",
       "version": 3
@@ -143,7 +143,7 @@
       "archivo": "T14.geojson",
       "bytes": 105580,
       "casas": 257,
-      "estado": "base",
+      "estado": "listo",
       "id": "T14",
       "sha256": "ea1be2346097ab673ce0dd3bc28d5e958cfdab63c2c9cd629430bfde9bc7b1fe",
       "version": 2
@@ -159,14 +159,14 @@
       "version": 2
     },
     {
-      "actualizado": "2026-12-22",
+      "actualizado": "2026-12-24",
       "archivo": "T16.geojson",
       "bytes": 110466,
       "casas": 260,
       "estado": "base",
       "id": "T16",
-      "sha256": "4126b4cc3c94c0ae98bead93f576a060d30c5a4c650649a7b7c7627753df42bd",
-      "version": 4
+      "sha256": "52ca39287fd8a519b54776bdb01e00312b02a7e5d302f878bdd6b04e472395ed",
+      "version": 5
     },
     {
       "actualizado": "2026-12-22",
